@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="212" viewBox="0 0 920 212" font-family="Arial, sans-serif" fill="#132945">
+  <title>One triple_cz rewrite removes three CZ gates</title>
+  <desc>On the top wire, three CZ gates alternate with PX(0, π/2) and PX(π/2, π/2). The equivalent circuit applies RZ(π/2) to both wires, then PX(0, π/2) to the top wire.</desc>
+  <rect width="920" height="212" rx="14" fill="#f4f7fb"/>
+  <g font-size="19" font-weight="bold">
+    <text x="28" y="39">Before</text>
+    <text x="550" y="39">After</text>
+  </g>
+  <g font-size="16" text-anchor="end" fill="#43566e">
+    <text x="448" y="39">3 CZ · 5 gates · depth 5</text>
+    <text x="892" y="39">0 CZ · 3 gates · depth 2</text>
+  </g>
+  <path d="M28 57H448 M550 57H892" stroke="#d2ddea"/>
+  <g font-size="18" fill="#43566e" text-anchor="middle">
+    <text x="39" y="108">q₀</text>
+    <text x="39" y="172">q₁</text>
+    <text x="561" y="108">q₀</text>
+    <text x="561" y="172">q₁</text>
+  </g>
+  <path d="M61 102H448 M61 166H448 M583 102H892 M583 166H892" fill="none" stroke="#607890" stroke-width="2"/>
+  <g fill="#7140b9">
+    <path d="M86 102V166 M245 102V166 M423 102V166" stroke="#7140b9" stroke-width="3"/>
+    <circle cx="86" cy="102" r="7"/><circle cx="86" cy="166" r="7"/>
+    <circle cx="245" cy="102" r="7"/><circle cx="245" cy="166" r="7"/>
+    <circle cx="423" cy="102" r="7"/><circle cx="423" cy="166" r="7"/>
+  </g>
+  <g fill="#dceaff" stroke="#4175bc" stroke-width="1.5">
+    <rect x="110" y="81" width="111" height="42" rx="7"/>
+    <rect x="269" y="81" width="130" height="42" rx="7"/>
+    <rect x="756" y="81" width="111" height="42" rx="7"/>
+  </g>
+  <g fill="#d6f5ed" stroke="#158578" stroke-width="1.5">
+    <rect x="607" y="81" width="106" height="42" rx="7"/>
+    <rect x="607" y="145" width="106" height="42" rx="7"/>
+  </g>
+  <g font-size="18" text-anchor="middle">
+    <text x="165.5" y="108">PX(0, π/2)</text>
+    <text x="334" y="108">PX(π/2, π/2)</text>
+    <text x="660" y="108">RZ(π/2)</text>
+    <text x="660" y="172">RZ(π/2)</text>
+    <text x="811.5" y="108">PX(0, π/2)</text>
+  </g>
+  <path d="M487 123H511 M487 132H511 M487 141H511" stroke="#43566e" stroke-width="3" stroke-linecap="round"/>
+</svg>

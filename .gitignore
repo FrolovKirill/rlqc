@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.coverage
+.env
+.env.*
+
+# Local research notes, historical sources and private exports
+/archive/
+/docs/research-2024.md
+/docs/expansion-2024.csv
+ChatExport*

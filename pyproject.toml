@@ -1,0 +1,28 @@
+[project]
+name = "rlqc"
+version = "0.1.0"
+description = "Local rewrites of quantum circuits in the RZ, PX, CZ basis"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "qiskit>=2,<3"]
+
+[build-system]
+requires = ["uv_build>=0.10,<0.11"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+source-include = ["assets/triple-cz.svg", "examples/*.py", "tests/*.py", "uv.lock"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 96
+src = ["src"]
+extend-exclude = ["archive"]
